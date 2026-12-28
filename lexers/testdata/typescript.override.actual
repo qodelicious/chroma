@@ -1,0 +1,6 @@
+class Dog extends Animal {
+  override speak(): string {
+    return "woof";
+  }
+  protected override readonly name = "dog";
+}

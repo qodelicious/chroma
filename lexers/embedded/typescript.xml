@@ -398,7 +398,7 @@
         <token type="NameOther" />
       </rule>
       <rule
-        pattern="(abstract|accessor|async|boolean|class|const|debugger|enum|export|extends|from|get|global|goto|implements|import|interface|namespace|package|private|protected|public|readonly|require|set|static|super|type|using)\b"
+        pattern="(abstract|accessor|async|boolean|class|const|debugger|enum|export|extends|from|get|global|goto|implements|import|interface|namespace|package|private|protected|public|readonly|require|set|override|static|super|type|using)\b"
       >
         <token type="KeywordReserved" />
       </rule>
